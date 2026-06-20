@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\btapc#\\Lab1_ConsoleBasic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF36D61B-981E-4468-99E2-D92A9C534578}|Lab3_ConsoleBasic\\Bai3.csproj|c:\\btapc#\\lab1_consolebasic\\lab3_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF36D61B-981E-4468-99E2-D92A9C534578}|Lab3_ConsoleBasic\\Bai3.csproj|solutionrelative:lab3_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7F8057-ED05-40B5-9433-8C7741B761AB}|Lab2_ConsoleBasic\\Bai2.csproj|c:\\btapc#\\lab1_consolebasic\\lab2_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7F8057-ED05-40B5-9433-8C7741B761AB}|Lab2_ConsoleBasic\\Bai2.csproj|solutionrelative:lab2_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5AA79F-2D3C-4650-BBC2-E35E503CB7F1}|Lab1_ConsoleBasic\\Bai1.csproj|c:\\btapc#\\lab1_consolebasic\\lab1_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5AA79F-2D3C-4650-BBC2-E35E503CB7F1}|Lab1_ConsoleBasic\\Bai1.csproj|solutionrelative:lab1_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9122B061-ED9A-4200-A7A1-9292ECFDFFB5}|Lab5_ConsoleBasic\\Bai5.csproj|c:\\btapc#\\lab1_consolebasic\\lab5_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9122B061-ED9A-4200-A7A1-9292ECFDFFB5}|Lab5_ConsoleBasic\\Bai5.csproj|solutionrelative:lab5_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7F8057-ED05-40B5-9433-8C7741B761AB}|Lab2_ConsoleBasic\\Bai2.csproj|c:\\btapc#\\lab1_consolebasic\\lab2_consolebasic\\bai2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD7F8057-ED05-40B5-9433-8C7741B761AB}|Lab2_ConsoleBasic\\Bai2.csproj|solutionrelative:lab2_consolebasic\\bai2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF36D61B-981E-4468-99E2-D92A9C534578}|Lab3_ConsoleBasic\\Bai3.csproj|c:\\btapc#\\lab1_consolebasic\\lab3_consolebasic\\bai3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BF36D61B-981E-4468-99E2-D92A9C534578}|Lab3_ConsoleBasic\\Bai3.csproj|solutionrelative:lab3_consolebasic\\bai3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0389AD4B-4BDA-495B-8844-58794CC37101}|Lab4_ConsoleBasic\\Bai4.csproj|c:\\btapc#\\lab1_consolebasic\\lab4_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0389AD4B-4BDA-495B-8844-58794CC37101}|Lab4_ConsoleBasic\\Bai4.csproj|solutionrelative:lab4_consolebasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab5_ConsoleBasic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab5_ConsoleBasic\\Program.cs",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab5_ConsoleBasic\\Program.cs",
+              "RelativeToolTip": "Lab5_ConsoleBasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:32:06.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab4_ConsoleBasic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab4_ConsoleBasic\\Program.cs",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab4_ConsoleBasic\\Program.cs",
+              "RelativeToolTip": "Lab4_ConsoleBasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:30:35.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bai3.csproj",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab3_ConsoleBasic\\Bai3.csproj",
+              "RelativeDocumentMoniker": "Lab3_ConsoleBasic\\Bai3.csproj",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab3_ConsoleBasic\\Bai3.csproj",
+              "RelativeToolTip": "Lab3_ConsoleBasic\\Bai3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T07:29:12.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab3_ConsoleBasic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab3_ConsoleBasic\\Program.cs",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab3_ConsoleBasic\\Program.cs",
+              "RelativeToolTip": "Lab3_ConsoleBasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:27:48.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bai2.csproj",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab2_ConsoleBasic\\Bai2.csproj",
+              "RelativeDocumentMoniker": "Lab2_ConsoleBasic\\Bai2.csproj",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab2_ConsoleBasic\\Bai2.csproj",
+              "RelativeToolTip": "Lab2_ConsoleBasic\\Bai2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T07:26:24.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab2_ConsoleBasic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2_ConsoleBasic\\Program.cs",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab2_ConsoleBasic\\Program.cs",
+              "RelativeToolTip": "Lab2_ConsoleBasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:26:01.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab1_ConsoleBasic\\Program.cs",
+              "ToolTip": "C:\\btapc#\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Program.cs",
+              "RelativeToolTip": "Lab1_ConsoleBasic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T07:18:19.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

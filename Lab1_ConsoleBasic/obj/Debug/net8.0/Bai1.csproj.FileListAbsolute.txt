@@ -1,0 +1,14 @@
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net8.0\Bai1.exe
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net8.0\Bai1.deps.json
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net8.0\Bai1.runtimeconfig.json
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net8.0\Bai1.dll
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net8.0\Bai1.pdb
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.GeneratedMSBuildEditorConfig.editorconfig
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.AssemblyInfoInputs.cache
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.AssemblyInfo.cs
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.csproj.CoreCompileInputs.cache
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.dll
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\refint\Bai1.dll
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.pdb
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\Bai1.genruntimeconfig.cache
+C:\btapc#\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net8.0\ref\Bai1.dll
